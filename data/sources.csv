@@ -1,0 +1,25 @@
+id,publisher,scheme,doc_type,method,title,url
+hdfc_flexi_cap_page,HDFC Mutual Fund,flexi_cap,scheme_page,snapshot,HDFC Flexi Cap Fund - scheme page (Direct),https://www.hdfcfund.com/explore/mutual-funds/hdfc-flexi-cap-fund/direct
+hdfc_large_cap_page,HDFC Mutual Fund,large_cap,scheme_page,snapshot,HDFC Large Cap Fund - scheme page (Direct),https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct
+hdfc_elss_page,HDFC Mutual Fund,elss,scheme_page,snapshot,HDFC ELSS Tax Saver Fund - scheme page (Direct),https://www.hdfcfund.com/explore/mutual-funds/hdfc-elss-tax-saver-fund/direct
+hdfc_mid_cap_page,HDFC Mutual Fund,mid_cap,scheme_page,snapshot,HDFC Mid Cap Fund - scheme page (Direct),https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-fund/direct
+hdfc_flexi_cap_kim,HDFC Mutual Fund,flexi_cap,kim,fetch_pdf,KIM - HDFC Flexi Cap Fund (Nov 25 2026),https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Flexi%20Cap%20Fund%20dated%20November%2025%2C%202026_0.pdf?VersionId=Q0ee9M9KpZPd1h8XTzMszDYXogZwRGoe
+hdfc_large_cap_kim,HDFC Mutual Fund,large_cap,kim,fetch_pdf,KIM - HDFC Large Cap Fund (Nov 25 2026),https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Large%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=YAhAMZf.whs5g9ZG4tSN0BKD30VBT35L
+hdfc_elss_kim,HDFC Mutual Fund,elss,kim,fetch_pdf,KIM - HDFC ELSS Tax Saver Fund (Nov 25 2026),https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20ELSS%20-%20Tax%20Saver%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=jusR0.yTxErEAffHZFY1oWzaCjI.yq8x
+hdfc_mid_cap_kim,HDFC Mutual Fund,mid_cap,kim,fetch_pdf,KIM - HDFC Mid Cap Fund (Nov 25 2026),https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM_HDFC%20Mid%20Cap%20Fund%20dated%20November%2025%2C%202026.pdf?VersionId=bO0q0TWuFM0bDuH0MGff4n9nB.omdmX6
+hdfc_request_statement,HDFC Mutual Fund,general,statement_guide,snapshot,HDFC MF - Request Statement (account / capital gains statements),https://www.hdfcfund.com/services/additional-info/request-statement
+hdfc_download_statement,HDFC Mutual Fund,general,statement_guide,snapshot,HDFC MF - Download Account Statement,https://www.hdfcfund.com/services/consolidated-account-statement
+hdfc_cas_faq,HDFC Mutual Fund,general,faq,snapshot,HDFC MF - Consolidated Account Statement FAQs,https://www.hdfcfund.com/services/faqs/consolidated-account-statement
+hdfc_redemption_faq,HDFC Mutual Fund,general,faq,snapshot,HDFC MF - Redemption Related FAQs,https://www.hdfcfund.com/services/faqs/redemption-related-faqs
+amfi_expense_ratio,AMFI,general,education,snapshot,AMFI Knowledge Centre - Expense Ratio,https://www.amfiindia.com/investor/knowledge-center-info?zoneName=expenseRatio
+amfi_categorisation,AMFI,general,education,snapshot,AMFI Knowledge Centre - Categorization of Mutual Fund Schemes,https://www.amfiindia.com/investor/knowledge-center-info?zoneName=CategorizationOfMutualFundSchemes
+amfi_download_cas,AMFI,general,statement_guide,snapshot,AMFI - Download CAS,https://www.amfiindia.com/online-center/download-cas
+amfi_sip,AMFI,general,education,snapshot,AMFI Investor Centre - Systematic Investment Plan (SIP),https://www.amfiindia.com/investor/become-mf-distributor?zoneName=sip
+amfi_riskometer_levels,AMFI (Mutual Funds Sahi Hai),general,education,fetch_html,What is a Riskometer and what are its levels,https://www.mutualfundssahihai.com/en/what-riskometer-and-what-are-different-levels
+amfi_riskometer_derived,AMFI (Mutual Funds Sahi Hai),general,education,fetch_html,How is the Riskometer of a scheme derived,https://www.mutualfundssahihai.com/en/how-riskometer-scheme-derived
+amfi_capital_gain_statement,AMFI (Mutual Funds Sahi Hai),general,statement_guide,fetch_html,How to get a capital gain statement for mutual funds,https://www.mutualfundssahihai.com/en/how-get-capital-gain-statement-mutual-funds
+amfi_elss,AMFI (Mutual Funds Sahi Hai),elss,education,fetch_html,ELSS - tax saving mutual fund,https://www.mutualfundssahihai.com/en/elss-fund-tax-saving-mutual-fund
+amfi_lock_in,AMFI (Mutual Funds Sahi Hai),general,education,fetch_html,What is a lock-in period,https://www.mutualfundssahihai.com/en/what-is-lock-in-period
+amfi_redemption_costs,AMFI (Mutual Funds Sahi Hai),general,education,fetch_html,What costs does one incur while redeeming mutual fund units (exit load),https://www.mutualfundssahihai.com/en/what-costs-does-one-incur-while-redeeming-mutual-fund-units
+amfi_scheme_expenses,AMFI (Mutual Funds Sahi Hai),general,education,fetch_html,What are the expenses incurred by a mutual fund scheme,https://www.mutualfundssahihai.com/en/what-are-expenses-incurred-mutual-fund-scheme
+sebi_cas,SEBI,general,statement_guide,fetch_html,SEBI Investor Portal - Consolidated Account Statement,https://investor.sebi.gov.in/consolidated_account_statement.html

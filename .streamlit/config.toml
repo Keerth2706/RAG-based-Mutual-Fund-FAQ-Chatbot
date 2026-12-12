@@ -1,0 +1,29 @@
+[client]
+toolbarMode = "minimal"   # hide developer-only controls (Deploy button etc.)
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#047857"
+baseRadius = "0.8rem"
+
+[theme.light]
+backgroundColor = "#F3F8F5"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#14231E"
+borderColor = "#DCE5E1"
+
+[theme.dark]
+primaryColor = "#34D399"
+backgroundColor = "#0F1513"
+secondaryBackgroundColor = "#18211E"
+textColor = "#E6EFEB"
+borderColor = "#2B3833"
+
+[theme.light.sidebar]
+backgroundColor = "#063F30"
+secondaryBackgroundColor = "#0B5440"
+textColor = "#ECFDF5"
+linkColor = "#A7F3D0"
+borderColor = "#1C6B55"
